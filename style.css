@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    /* background-color:purple; */
+    background-image: linear-gradient(to left, rgb(165, 78, 235), rgb(104, 147, 254));
+    padding: 10px;
+}
+
+nav ul {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+
+}
+
+nav ul li {
+    list-style-type: none;
+    font-family: "Instrument Serif", serif;
+    padding: 7px;
+    font-size: 19px;
+    font-weight: bolder;
+    transition: color 0.3s ease;
+}
+
+nav ul li:hover {
+    color: rgb(76, 154, 218);
+    cursor: pointer;
+}
+
+.logo {
+    font-size: 30px;
+    font-family: "Black Ops One", system-ui;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    height: 65vh;
+    background-image: linear-gradient(to right, rgb(43, 112, 112), rgb(177, 221, 0));
+    align-items: center;
+}
+
+.one {
+    font-size: 85px;
+    color: blue;
+    font-family: "Instrument Serif", serif;
+
+
+}
+
+.two {
+    font-size: 30px;
+    color: purple;
+    font-family: "Instrument Serif", serif;
+
+}
+
+.hero-right img {
+    border-radius: 15px;
+}
+
+.btn {
+    background-color: darkblue;
+    color: white;
+    padding: 7px;
+    font-size: 13px;
+    font-family: "Roboto Condensed", sans-serif;
+    border-radius: 15px;
+    border: 3px solid rgb(43, 112, 112);
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: rgb(177, 221, 0);
+    cursor: pointer;
+}
+
+.project1 {
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(to left, rgb(110, 196, 29), rgb(9, 150, 237));
+
+}
+
+.p1 {
+    align-items: center;
+    gap: 20px;
+
+    display: flex;
+
+}
+
+.p1-text {
+    font-family: "Roboto Condensed", sans-serif;
+
+
+
+}
+
+.p1-image img {
+    border-radius: 50px;
+    border: 5px;
+}
+
+.project2 {
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(to right, rgb(110, 196, 29), rgb(9, 150, 237));
+
+}
+
+.p2 {
+    align-items: center;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+
+}
+
+.p2-text {
+    font-family: "Roboto Condensed", sans-serif;
+
+
+
+}
+
+.p2-image {
+    border-radius: 20px;
+
+}
+
+.p1-image img,
+.p2-image img {
+    width: 640px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 100px;
+    margin: 40px;
+}
+
+.project3 {
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(to left, rgb(110, 196, 29), rgb(9, 150, 237));
+
+}
+
+.p3 {
+    align-items: center;
+    gap: 20px;
+
+    display: flex;
+
+}
+
+.p3-text {
+    font-family: "Roboto Condensed", sans-serif;
+
+
+
+}
+
+.p3-image img {
+    border: 5px;
+    width: 590px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+
+.p1,
+.p2,
+.p3 {
+    border: 2px solid rgb(34, 208, 208);
+    padding: 70px 50px;
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.foot {
+    padding: 15px;
+    text-align: center;
+    background-image: linear-gradient(to right, rgb(165, 78, 235), rgb(104, 147, 254));
+}
